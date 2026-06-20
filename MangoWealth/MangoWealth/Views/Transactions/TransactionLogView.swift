@@ -182,3 +182,11 @@ struct TransactionRow: View {
         }
     }
 }
+
+// MARK: - Previews
+
+#Preview("Lịch sử giao dịch") {
+    TransactionLogView()
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}

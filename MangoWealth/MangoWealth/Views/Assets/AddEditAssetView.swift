@@ -424,3 +424,29 @@ struct AddEditAssetView: View {
         .listRowBackground(Color.mangoCard)
     }
 }
+
+// MARK: - Previews
+
+#Preview("Thêm Vàng") {
+    AddEditAssetView(assetType: .gold, mode: .add)
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}
+
+#Preview("Thêm Crypto") {
+    AddEditAssetView(assetType: .crypto, mode: .add)
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}
+
+#Preview("Thêm Tiết kiệm") {
+    AddEditAssetView(assetType: .savings, mode: .add)
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}
+
+#Preview("Thêm Ví EVM") {
+    AddEditAssetView(assetType: .evmWallet, mode: .add)
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}

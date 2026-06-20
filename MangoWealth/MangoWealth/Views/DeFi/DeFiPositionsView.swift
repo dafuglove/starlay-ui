@@ -229,3 +229,23 @@ struct TokenAmountRow: View {
         }
     }
 }
+
+// MARK: - Previews
+
+#Preview("Vị thế DeFi") {
+    DeFiPositionsView()
+        .environmentObject(PriceService())
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}
+
+#Preview("DeFi — trống") {
+    DeFiPositionsView()
+        .environmentObject(PriceService())
+        .modelContainer(for: [DeFiPosition.self, EVMWallet.self, SVMWallet.self,
+                               GoldAsset.self, CashAsset.self, SavingsAsset.self,
+                               StockVNAsset.self, BondAsset.self, MutualFundAsset.self,
+                               CryptoAsset.self, CEXAccount.self, Transaction.self,
+                               PriceSnapshot.self], inMemory: true)
+        .preferredColorScheme(.dark)
+}

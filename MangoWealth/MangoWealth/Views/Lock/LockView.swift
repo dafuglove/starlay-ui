@@ -208,3 +208,19 @@ struct LockView: View {
         }
     }
 }
+
+// MARK: - Previews
+
+#Preview("Lần đầu — tạo PIN") {
+    LockView()
+        .environmentObject(AuthenticationManager())
+        .preferredColorScheme(.dark)
+}
+
+#Preview("Mở khoá bằng PIN") {
+    let auth = AuthenticationManager()
+    _ = KeychainService.shared.savePasscode("123456")
+    return LockView()
+        .environmentObject(auth)
+        .preferredColorScheme(.dark)
+}

@@ -273,3 +273,25 @@ struct DashboardView: View {
         .clipShape(RoundedRectangle(cornerRadius: 8))
     }
 }
+
+// MARK: - Previews
+
+#Preview("Dashboard — có dữ liệu") {
+    let container = makePreviewContainer()
+    let ps = PriceService()
+    return DashboardView()
+        .environmentObject(ps)
+        .modelContainer(container)
+        .preferredColorScheme(.dark)
+}
+
+#Preview("Dashboard — trống") {
+    DashboardView()
+        .environmentObject(PriceService())
+        .modelContainer(for: [GoldAsset.self, CashAsset.self, SavingsAsset.self,
+                               StockVNAsset.self, BondAsset.self, MutualFundAsset.self,
+                               CryptoAsset.self, CEXAccount.self, EVMWallet.self,
+                               SVMWallet.self, DeFiPosition.self, Transaction.self,
+                               PriceSnapshot.self], inMemory: true)
+        .preferredColorScheme(.dark)
+}

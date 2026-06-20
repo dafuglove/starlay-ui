@@ -252,6 +252,15 @@ private struct SVMRow: View {
     }
 }
 
+// MARK: - Previews
+
+#Preview("Danh sách tài sản") {
+    AssetListView()
+        .environmentObject(PriceService())
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}
+
 // MARK: - Generic Asset Row
 
 private struct AssetRow: View {

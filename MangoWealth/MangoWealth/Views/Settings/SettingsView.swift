@@ -328,3 +328,28 @@ struct iCloudTab: View {
         .listRowBackground(Color.mangoCard)
     }
 }
+
+// MARK: - Previews
+
+#Preview("Cài đặt — Kết nối") {
+    SettingsView()
+        .environmentObject(AuthenticationManager())
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}
+
+#Preview("Tab Bảo mật") {
+    NavigationStack {
+        SecurityTab()
+            .environmentObject(AuthenticationManager())
+    }
+    .preferredColorScheme(.dark)
+}
+
+#Preview("Tab iCloud") {
+    NavigationStack {
+        iCloudTab()
+            .modelContainer(makePreviewContainer())
+    }
+    .preferredColorScheme(.dark)
+}

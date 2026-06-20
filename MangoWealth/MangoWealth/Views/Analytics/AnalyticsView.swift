@@ -301,3 +301,12 @@ struct AnalyticsView: View {
         .clipShape(RoundedRectangle(cornerRadius: 16))
     }
 }
+
+// MARK: - Previews
+
+#Preview("Phân tích — 1 tháng") {
+    AnalyticsView()
+        .environmentObject(PriceService())
+        .modelContainer(makePreviewContainer())
+        .preferredColorScheme(.dark)
+}
