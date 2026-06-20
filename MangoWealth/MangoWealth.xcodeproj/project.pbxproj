@@ -1,0 +1,512 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2000000000000000000000A1 /* MangoWealthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000A1 /* MangoWealthApp.swift */; };
+		2000000000000000000000A2 /* AuthenticationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000A2 /* AuthenticationManager.swift */; };
+		2000000000000000000000A3 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000A3 /* MainTabView.swift */; };
+		2000000000000000000000B1 /* Assets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000B1 /* Assets.swift */; };
+		2000000000000000000000B2 /* DeFiPosition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000B2 /* DeFiPosition.swift */; };
+		2000000000000000000000B3 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000B3 /* Transaction.swift */; };
+		2000000000000000000000C1 /* LockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000C1 /* LockView.swift */; };
+		2000000000000000000000C2 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000C2 /* DashboardView.swift */; };
+		2000000000000000000000C3 /* AssetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000C3 /* AssetListView.swift */; };
+		2000000000000000000000C4 /* AddEditAssetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000C4 /* AddEditAssetView.swift */; };
+		2000000000000000000000C5 /* DeFiPositionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000C5 /* DeFiPositionsView.swift */; };
+		2000000000000000000000C6 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000C6 /* AnalyticsView.swift */; };
+		2000000000000000000000C7 /* TransactionLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000C7 /* TransactionLogView.swift */; };
+		2000000000000000000000C8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000C8 /* SettingsView.swift */; };
+		2000000000000000000000D1 /* PriceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000D1 /* PriceService.swift */; };
+		2000000000000000000000D2 /* BinanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000D2 /* BinanceService.swift */; };
+		2000000000000000000000D3 /* BybitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000D3 /* BybitService.swift */; };
+		2000000000000000000000D4 /* NansenService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000D4 /* NansenService.swift */; };
+		2000000000000000000000D5 /* ZerionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000D5 /* ZerionService.swift */; };
+		2000000000000000000000D6 /* HeliusService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000D6 /* HeliusService.swift */; };
+		2000000000000000000000D7 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000D7 /* KeychainService.swift */; };
+		2000000000000000000000E1 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000E1 /* Formatters.swift */; };
+		2000000000000000000000E2 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000E2 /* Constants.swift */; };
+		2000000000000000000000E3 /* PreviewHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000E3 /* PreviewHelpers.swift */; };
+		2000000000000000000000F3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1000000000000000000000F3 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1000000000000000000000A1 /* MangoWealthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MangoWealthApp.swift; sourceTree = "<group>"; };
+		1000000000000000000000A2 /* AuthenticationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationManager.swift; sourceTree = "<group>"; };
+		1000000000000000000000A3 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		1000000000000000000000B1 /* Assets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assets.swift; sourceTree = "<group>"; };
+		1000000000000000000000B2 /* DeFiPosition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeFiPosition.swift; sourceTree = "<group>"; };
+		1000000000000000000000B3 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		1000000000000000000000C1 /* LockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockView.swift; sourceTree = "<group>"; };
+		1000000000000000000000C2 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		1000000000000000000000C3 /* AssetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetListView.swift; sourceTree = "<group>"; };
+		1000000000000000000000C4 /* AddEditAssetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEditAssetView.swift; sourceTree = "<group>"; };
+		1000000000000000000000C5 /* DeFiPositionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeFiPositionsView.swift; sourceTree = "<group>"; };
+		1000000000000000000000C6 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
+		1000000000000000000000C7 /* TransactionLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionLogView.swift; sourceTree = "<group>"; };
+		1000000000000000000000C8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1000000000000000000000D1 /* PriceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceService.swift; sourceTree = "<group>"; };
+		1000000000000000000000D2 /* BinanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BinanceService.swift; sourceTree = "<group>"; };
+		1000000000000000000000D3 /* BybitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BybitService.swift; sourceTree = "<group>"; };
+		1000000000000000000000D4 /* NansenService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NansenService.swift; sourceTree = "<group>"; };
+		1000000000000000000000D5 /* ZerionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZerionService.swift; sourceTree = "<group>"; };
+		1000000000000000000000D6 /* HeliusService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeliusService.swift; sourceTree = "<group>"; };
+		1000000000000000000000D7 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		1000000000000000000000E1 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		1000000000000000000000E2 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		1000000000000000000000E3 /* PreviewHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewHelpers.swift; sourceTree = "<group>"; };
+		1000000000000000000000F1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1000000000000000000000F2 /* MangoWealth.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MangoWealth.entitlements; sourceTree = "<group>"; };
+		1000000000000000000000F3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4000000000000000000000A2 /* MangoWealth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MangoWealth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4000000000000000000000A4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3000000000000000000000A1 /* MangoWealth */ = {
+			isa = PBXGroup;
+			children = (
+				3000000000000000000000A3 /* App */,
+				3000000000000000000000A4 /* Models */,
+				3000000000000000000000A5 /* Views */,
+				3000000000000000000000AD /* Services */,
+				3000000000000000000000AE /* Utils */,
+				1000000000000000000000F3 /* Assets.xcassets */,
+				1000000000000000000000F1 /* Info.plist */,
+				1000000000000000000000F2 /* MangoWealth.entitlements */,
+			);
+			path = MangoWealth;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000A2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4000000000000000000000A2 /* MangoWealth.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000A3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000A1 /* MangoWealthApp.swift */,
+				1000000000000000000000A2 /* AuthenticationManager.swift */,
+				1000000000000000000000A3 /* MainTabView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000A4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000B1 /* Assets.swift */,
+				1000000000000000000000B2 /* DeFiPosition.swift */,
+				1000000000000000000000B3 /* Transaction.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000A5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3000000000000000000000A6 /* Lock */,
+				3000000000000000000000A7 /* Dashboard */,
+				3000000000000000000000A8 /* Assets */,
+				3000000000000000000000A9 /* DeFi */,
+				3000000000000000000000AA /* Analytics */,
+				3000000000000000000000AB /* Transactions */,
+				3000000000000000000000AC /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000A6 /* Lock */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000C1 /* LockView.swift */,
+			);
+			path = Lock;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000A7 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000C2 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000A8 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000C3 /* AssetListView.swift */,
+				1000000000000000000000C4 /* AddEditAssetView.swift */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000A9 /* DeFi */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000C5 /* DeFiPositionsView.swift */,
+			);
+			path = DeFi;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000AA /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000C6 /* AnalyticsView.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000AB /* Transactions */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000C7 /* TransactionLogView.swift */,
+			);
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000AC /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000C8 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000AD /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000D1 /* PriceService.swift */,
+				1000000000000000000000D2 /* BinanceService.swift */,
+				1000000000000000000000D3 /* BybitService.swift */,
+				1000000000000000000000D4 /* NansenService.swift */,
+				1000000000000000000000D5 /* ZerionService.swift */,
+				1000000000000000000000D6 /* HeliusService.swift */,
+				1000000000000000000000D7 /* KeychainService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3000000000000000000000AE /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				1000000000000000000000E1 /* Formatters.swift */,
+				1000000000000000000000E2 /* Constants.swift */,
+				1000000000000000000000E3 /* PreviewHelpers.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		5000000000000000000000A0 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				3000000000000000000000A1 /* MangoWealth */,
+				3000000000000000000000A2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4000000000000000000000A1 /* MangoWealth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5000000000000000000000A2 /* Build configuration list for PBXNativeTarget "MangoWealth" */;
+			buildPhases = (
+				4000000000000000000000A3 /* Sources */,
+				4000000000000000000000A4 /* Frameworks */,
+				4000000000000000000000A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MangoWealth;
+			productName = MangoWealth;
+			productReference = 4000000000000000000000A2 /* MangoWealth.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5000000000000000000000A1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					4000000000000000000000A1 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+				};
+			};
+			buildConfigurationList = 5000000000000000000000A3 /* Build configuration list for PBXProject "MangoWealth" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = 5000000000000000000000A0 /* Root */;
+			productRefGroup = 3000000000000000000000A2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4000000000000000000000A1 /* MangoWealth */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4000000000000000000000A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2000000000000000000000F3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4000000000000000000000A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2000000000000000000000A1 /* MangoWealthApp.swift in Sources */,
+				2000000000000000000000A2 /* AuthenticationManager.swift in Sources */,
+				2000000000000000000000A3 /* MainTabView.swift in Sources */,
+				2000000000000000000000B1 /* Assets.swift in Sources */,
+				2000000000000000000000B2 /* DeFiPosition.swift in Sources */,
+				2000000000000000000000B3 /* Transaction.swift in Sources */,
+				2000000000000000000000C1 /* LockView.swift in Sources */,
+				2000000000000000000000C2 /* DashboardView.swift in Sources */,
+				2000000000000000000000C3 /* AssetListView.swift in Sources */,
+				2000000000000000000000C4 /* AddEditAssetView.swift in Sources */,
+				2000000000000000000000C5 /* DeFiPositionsView.swift in Sources */,
+				2000000000000000000000C6 /* AnalyticsView.swift in Sources */,
+				2000000000000000000000C7 /* TransactionLogView.swift in Sources */,
+				2000000000000000000000C8 /* SettingsView.swift in Sources */,
+				2000000000000000000000D1 /* PriceService.swift in Sources */,
+				2000000000000000000000D2 /* BinanceService.swift in Sources */,
+				2000000000000000000000D3 /* BybitService.swift in Sources */,
+				2000000000000000000000D4 /* NansenService.swift in Sources */,
+				2000000000000000000000D5 /* ZerionService.swift in Sources */,
+				2000000000000000000000D6 /* HeliusService.swift in Sources */,
+				2000000000000000000000D7 /* KeychainService.swift in Sources */,
+				2000000000000000000000E1 /* Formatters.swift in Sources */,
+				2000000000000000000000E2 /* Constants.swift in Sources */,
+				2000000000000000000000E3 /* PreviewHelpers.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5000000000000000000000A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5000000000000000000000A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5000000000000000000000A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MangoWealth/MangoWealth.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MangoWealth/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mangowealth.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5000000000000000000000A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MangoWealth/MangoWealth.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MangoWealth/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mangowealth.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5000000000000000000000A2 /* Build configuration list for PBXNativeTarget "MangoWealth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5000000000000000000000A6 /* Debug */,
+				5000000000000000000000A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5000000000000000000000A3 /* Build configuration list for PBXProject "MangoWealth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5000000000000000000000A4 /* Debug */,
+				5000000000000000000000A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 5000000000000000000000A1 /* Project object */;
+}
